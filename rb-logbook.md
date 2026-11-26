@@ -1,5 +1,23 @@
 # ENPH 352 Optical Pumping of Rubidum - Logbook
 
+## 2026-11-26 Lab Session 2
+
+### Intro
+> **Goal**: Complete data collection for Task 1 parts 6-8, and answer the questions. For the choose-your-adventure part, I want to pick Transient/Dynamic effects. I think this one is cool because it would importance in sensing of fast-changing magnetic fields of lesser or comparable strength to the Earth magnetic field. Part 1 is also useful for commercial devices packaged with a temperature sensor but without a temperature regulator. 
+>
+> **Approach**: Continue following the lab procedure. First, I will start the field sweep at the zero-field transition, so that I see one side. (The other should just appear mirrored.) Then, apply the RF field of 150 kHz and see if I can find two troughs in detector signal -- where the RF photons are the right wavelength to shuffle electrons out of the dark Zeeman level.
+>
+> **Questions**: Biggest question: should I expect the valence electrons to stay at the lowest-energy hyperfine level (F), or be spread between the hyperfine levels. I know statistical mechanics tells me to expect the first at low temperatures and the second at high temperatures, but where's the dividing line? (Take this to either the instructor or my class). Another question I have is what determines the width of the absorption peak for both the optical photon and RF photon absorption.
+
+Paper notes: upload 3 pages "Coil current - field", "Oscilloscope setting", and "Adjust RF amplitude to optimize signal".
+
+### Conclusion
+> **Summary**: By applying a 150 kHz sine wave at 100 mVpp, I saw two dips in detector signal close to 0.2 and 0.3 Gauss of magnetic field. This is close to the lab manual example measurements on page 4-9. This would give a calculation for the parameter $g_F$, dependent on nuclear spin, of 1/3 and 1/2, the theoretical values for 85RB and 87R which I confirmed in the prelab. I further found that the voltage dip scales sublinearly with the applied RF amplitude, and does not increase beyond some threshold between 3Vpp and 10Vpp. I see no extra dips within my sweep range.
+>
+> **Next steps**: I still need to complete Task 1-8, measurement of the transition frequency vs coil current for each isotope. I suppose, to confirm that the transition occurs when the energy is constant.
+>
+> **Open Questions**: Why do the oscilloscope traces look so much more noisy than the calibration trace that I took last week? Why does this oscilloscope (Rigol DS1202-E) have no digital filtering option?
+
 ## 2026-11-19 Lab Session 1
 
 ### Intro
@@ -23,8 +41,6 @@ Corrections to prelab:
 6. The coil magnetic fields are: Vertical field max 1.5 Gauss, Horizontal sweep field 0.6 Gauss/Ampere and maximum 0.6 Gauss.Field controls are unipolar, to switch field direction reverse the banana plugs plugged into the bottom of the instrument panel.
 7. Sweep field sense resistor is 1.0 Ohms, 1%.
 8. Sweep field points from the lamp to the detector.
-8. Sweep vol
-
 
 Section 3C. Optics tells how to align the plano-convex lenses (which act as collimators) with respect to the lamp and the detector to get the most parallel light. 
 
@@ -35,9 +51,9 @@ Better alignment can be done later.
 
 Section 4B. Low Field Resonances is the Task 1 experiment. Figure 4B-1 shows where the optics should be placed, which is where they are now. 
 
-16:49 I took a while to set up the oscilloscope, but I was able to get a trace. 
+16:49 I took a while to set up the oscilloscope, but I was able to get a trace which gives the magnetic field calibration. 
 - Vertical field setting 2.72 on the dial.
-- Horizontal field at a
+- Horizontal field sweep 246ms/1s at the trough.
 
 Vancouver: vertical field Down 50,023 nT; North 17715.6, East 4836.7.
  
@@ -47,4 +63,4 @@ Vancouver: vertical field Down 50,023 nT; North 17715.6, East 4836.7.
 > 
 > Next steps: Determine B from the calibration sweep and compare to the reference geomagnetic field in Vancouver. Try out the RF Generator and complete the rest of the lab.
 > 
-> Questions: 
+> Questions: Take the starting questions to the instructor. 
