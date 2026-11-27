@@ -11,12 +11,14 @@
 
 Paper notes: upload 3 pages "Coil current - field", "Oscilloscope setting", and "Adjust RF amplitude to optimize signal".
 
+[Paper Notes 11-26](rb-notes-1226.pdf)
+
 ### Conclusion
 > **Summary**: By applying a 150 kHz sine wave at 100 mVpp, I saw two dips in detector signal close to 0.2 and 0.3 Gauss of magnetic field. This is close to the lab manual example measurements on page 4-9. This would give a calculation for the parameter $g_F$, dependent on nuclear spin, of 1/3 and 1/2, the theoretical values for 85RB and 87R which I confirmed in the prelab. I further found that the voltage dip scales sublinearly with the applied RF amplitude, and does not increase beyond some threshold between 3Vpp and 10Vpp. I see no extra dips within my sweep range.
 >
 > **Next steps**: I still need to complete Task 1-8, measurement of the transition frequency vs coil current for each isotope. I suppose, to confirm that the transition occurs when the energy is constant.
 >
-> **Open Questions**: Why do the oscilloscope traces look so much more noisy than the calibration trace that I took last week? Why does this oscilloscope (Rigol DS1202-E) have no digital filtering option?
+> **Open Questions**: Why do the oscilloscope traces look so much more noisy than the calibration trace that I took last week? Why does this oscilloscope (Rigol DS1202-E) have no digital filtering option? Also, the previous two questions. I have not found time with Ismail to ask these questions.
 
 ## 2026-11-19 Lab Session 1
 
